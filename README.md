@@ -2,72 +2,67 @@
 
 ## 1. Project Overview
 
-The **Medical Equipment Sterilization Tracker** is a menu-driven C++ application designed to manage medical instruments and organize their sterilization process.
+The Medical Equipment Sterilization Tracker is a menu-driven C++ application designed to manage medical instruments and track their sterilization process.
 
-The system helps maintain an inventory of medical equipment, manage instruments waiting for sterilization, and keep track of completed sterilization activities.
-
-This project demonstrates the practical use of fundamental data structures and algorithms to solve a real-world management problem.
+The system allows users to manage an instrument inventory, search for instruments, organize sterilization requests, and keep records of completed sterilization cycles.
 
 ## 2. Project Features
 
-The system is designed to provide the following features:
-
-- Add and manage medical instrument records.
-- Delete and update instrument information.
-- Search for instruments using their IDs.
-- Display the available instrument inventory.
-- Manage instruments waiting for sterilization.
-- Track completed sterilization activities.
-- Organize and retrieve instrument records efficiently.
-- Handle invalid inputs and unsuccessful operations.
+- Add new medical instruments.
+- Delete existing instruments.
+- Update instrument names.
+- Display the instrument inventory.
+- Search for instruments using a Binary Search Tree (BST).
+- Search for instruments using Linear Search.
+- Request sterilization by adding instruments to a waiting queue.
+- Sterilize the next instrument in FIFO order.
+- Store completed sterilization records using a stack.
+- Display waiting queue information.
+- Display completed sterilization cycles.
+- View the latest completed cycle.
+- Display structure sizes.
+- Sort the inventory using Bubble Sort.
+- Display BST Inorder and Preorder traversals.
+- Validate user input and handle invalid operations.
 
 ## 3. Data Structures Used
 
-The project uses the following data structures:
+### Linked List
+Used to store and manage the medical instrument inventory. It supports insertion, deletion, searching, and displaying instruments.
 
-### 3.1 Stack
+### Stack
+Used to store completed sterilization cycle records. It follows the Last In, First Out (LIFO) principle.
 
-Used to keep track of recently completed sterilization cycles, following the Last In, First Out (LIFO) principle.
+### Queue
+Used to manage instruments waiting for sterilization. It follows the First In, First Out (FIFO) principle.
 
-### 3.2 Queue
-
-Used to manage medical instruments waiting for sterilization, following the First In, First Out (FIFO) principle.
-
-### 3.3 Linked List
-
-Used to maintain the medical instrument inventory and support insertion, deletion, searching, updating, sorting, and displaying records.
-
-### 3.4 Binary Search Tree (BST)
-
-Used to organize medical instrument records and support efficient searching, insertion, deletion, and tree traversal operations based on instrument IDs.
+### Binary Search Tree (BST)
+Used to organize instruments by their IDs and support searching, deletion, and tree traversals.
 
 ## 4. Algorithms Used
 
-### 4.1 Bubble Sort
+### Linear Search
+Used to find an instrument by checking the inventory elements one by one.
 
-**Selected Algorithm:** Bubble Sort
+### Binary Search Tree Search
+Used to locate an instrument based on its ID through the BST structure.
 
-**Purpose:** Sorts medical instruments in ascending order based on their codes by comparing adjacent elements and swapping them when they are in the wrong order.
+### Bubble Sort
+Used to sort the instrument inventory by instrument ID.
 
-**Time Complexity:**
-- Best Case: O(n) only if an optimized version with early termination is implemented.
-- Average Case: O(n²).
-- Worst Case: O(n²).
+### Tree Traversal
+The application supports:
+- Inorder Traversal.
+- Preorder Traversal.
 
-Where n represents the number of medical instruments.
+## 5. Technologies and Requirements
 
-## 5. Requirements
-
-To compile and run this project, you need:
-
-- A C++ compiler (GCC or MinGW).
-- C++11 or later.
-- Visual Studio Code or another C++ development environment.
-- The project source files.
+- Programming Language: C++
+- IDE: Microsoft Visual Studio 2022
+- Standard Libraries: iostream and string
+- Data structures are implemented manually using C++.
 
 ## 6. Project Folder Structure
-
-The project is organized into the following folders and files:
 
 ```text
 Medical-Equipment-Sterilization-Tracker/
@@ -75,99 +70,77 @@ Medical-Equipment-Sterilization-Tracker/
 ├── README.md
 │
 ├── Source_Code/
-│   ├── main.cpp
-│   ├── Stack.cpp
-│   ├── Stack.h
-│   ├── Queue.cpp
-│   ├── Queue.h
-│   ├── LinkedList.cpp
-│   ├── LinkedList.h
-│   ├── BST.cpp
-│   └── BST.h
+│   └── Medical_Equipment_Sterilization_Tracker.cpp
 │
-├── Report/
-│   └── Project_Report.pdf
+├── Tests/
+│   └── Test_Cases.md
 │
 ├── Screenshots/
 │
-└── Tests/
+├── 01_Main_Menu.png
+├── 02_Add_Instrument.png
+├── 03_Display_Inventory.png
+├── 04_BST_Search.png
+├── 05_Queue_Enqueue.png
+├── 06_Sterilization.png
+├── 07_Waiting_Queue.png
+├── 08_Completed_Cycles.png
+├── 09_BST_Inorder.png
+├── 10_BST_Preorder.png
+├── 11_Linear_Search.png
+├── 12_Queue_Front.png
+├── 13_Latest_Cycle.png
+├── 14_Structure_Sizes.png
+├── 15_Bubble_Sort.png
+├── 16_Duplicate_ID.png
+├── 17_Invalid_ID.png
+├── 18_Empty_Queue.png
+└── 19_Invalid_Menu.png
+│
+└── Report/
+    └── Project_Report.pdf
 ```
 
-**Note:** The folder structure may be updated to match the final project implementation and repository files.
+## 7. How to Run the Project
 
-## 7. How to Compile and Run
-
-### Requirements
-
-- GCC or MinGW C++ Compiler.
-- C++11 or later.
-- Visual Studio Code or another C++ IDE.
-
-### Steps
-
-1. Download or clone the project repository from GitHub.
-2. Open the project folder in Visual Studio Code.
-3. Open the terminal inside the project directory.
-4. Compile the project using the appropriate compilation command.
-5. Run the generated executable.
-6. Follow the displayed menu instructions to manage medical instruments.
-
-**Note:** The final compilation and execution commands depend on the project's final file organization and whether the data structures are integrated into one application or maintained as separate programs.
+1. Open Microsoft Visual Studio 2022.
+2. Create or open a C++ project.
+3. Add `Medical_Equipment_Sterilization_Tracker.cpp` to the project.
+4. Build the solution.
+5. Run the program.
+6. Use the displayed menu to access the available features.
 
 ## 8. Testing
 
-The project should be tested to ensure that all operations work correctly.
+The application was tested using Microsoft Visual Studio 2022.
 
-The following test cases are recommended:
+Testing covered:
+- Adding, deleting, and updating instruments.
+- Displaying and searching the inventory.
+- Queue and stack operations.
+- BST searching and traversals.
+- Bubble Sort.
+- Invalid input and error handling.
 
-- Test inserting a new medical instrument.
-- Test deleting an existing instrument.
-- Test searching for an existing and a non-existing instrument.
-- Test updating instrument information.
-- Test sorting instruments by their codes.
-- Test Stack push and pop operations.
-- Test Queue enqueue and dequeue operations.
-- Test Binary Search Tree insertion, deletion, and searching.
-- Test invalid inputs and duplicate instrument codes.
-- Test displaying the stored instrument records.
+Test cases and results are documented in the `Tests` folder, and screenshots of the program outputs are available in the `Screenshots` folder.
 
-## 9. Screenshots
+## 9. Team Members
 
-Screenshots of the program execution can be added to the `Screenshots` folder.
-
-Suggested screenshots include:
-
-- Main Menu.
-- Adding a Medical Instrument.
-- Searching for an Instrument.
-- Displaying the Instrument Inventory.
-- Stack Operations.
-- Queue Operations.
-- Binary Search Tree Operations.
-- Sorting Instruments.
-
-## 10. Team Members
-
-| Student Name | University ID | Responsibility |
+| Name | Student ID | Responsibility |
 |---|---|---|
 | Basmala Asser | 200080463 | Linked List |
-| Eman Mohamed | 200081571 | Binary Search Tree (BST) |
+| Eman Mohamed | 200081571 | Binary Search Tree |
 | Alaa Magdy | 200081756 | Searching and Sorting, Testing, Project Report, README File, and GitHub Management |
 | Badr Ali | 200086272 | Stack |
 | Emad Alaa | 200070318 | Queue |
 
-## 11. Project Information
+## 10. Project Information
 
-- **Course:** CS212 – Data Structures
-- **Section:** 7199
-- **Project Number:** 117
-- **Project Title:** Medical Equipment Sterilization Tracker
-- **Implementation Language:** C++
+- Course: CS212 – Data Structures
+- Section: 7199
+- Project Number: 117
+- Project Title: Medical Equipment Sterilization Tracker
 
-## 12. Conclusion
+## 11. Conclusion
 
-The Medical Equipment Sterilization Tracker demonstrates how fundamental data structures and algorithms can be applied to manage medical equipment and organize sterilization activities.
-
-By implementing Stack, Queue, Linked List, and Binary Search Tree, the project provides practical experience in data organization, searching, sorting, and memory management using C++.
-
-This project was developed as part of the CS212 – Data Structures course for educational purposes.
+The project demonstrates the practical use of fundamental data structures and algorithms in a medical equipment management application. It combines Linked Lists, Stacks, Queues, Binary Search Trees, searching, and sorting to manage instruments and track sterilization activities.
