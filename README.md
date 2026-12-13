@@ -62,44 +62,6 @@ The application supports:
 - Standard Libraries: iostream and string
 - Data structures are implemented manually using C++.
 
-## 6. Project Folder Structure
-
-```text
-Medical-Equipment-Sterilization-Tracker/
-│
-├── README.md
-│
-├── Source_Code/
-│   └── Medical_Equipment_Sterilization_Tracker.cpp
-│
-├── Tests/
-│   └── Test_Cases.md
-│
-├── Screenshots/
-│
-├── 01_Main_Menu.png
-├── 02_Add_Instrument.png
-├── 03_Display_Inventory.png
-├── 04_BST_Search.png
-├── 05_Queue_Enqueue.png
-├── 06_Sterilization.png
-├── 07_Waiting_Queue.png
-├── 08_Completed_Cycles.png
-├── 09_BST_Inorder.png
-├── 10_BST_Preorder.png
-├── 11_Linear_Search.png
-├── 12_Queue_Front.png
-├── 13_Latest_Cycle.png
-├── 14_Structure_Sizes.png
-├── 15_Bubble_Sort.png
-├── 16_Duplicate_ID.png
-├── 17_Invalid_ID.png
-├── 18_Empty_Queue.png
-└── 19_Invalid_Menu.png
-│
-└── Report/
-    └── Project_Report.pdf
-```
 
 ## 7. How to Run the Project
 
